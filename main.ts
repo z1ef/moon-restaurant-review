@@ -5,7 +5,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 // worth ordering is the view — Earth hanging blue over the crater.
 // Verdict first (four stars, one off), complaint (dust in everything,
 // a $9,000 tasting menu), atmosphere (the window seat, Earth above
-// the crater), recommendation (go), and the turn lands on the last
+// the crater), recommendation (go), and the punch lands on the last
 // three words.
 const REVIEW =
   "Four stars, one off for the dust: it is in the soup, on the bread, and all over the $9,000 tasting menu, but the window seat, Earth hanging blue above the crater, is the finest dining room I have ever reviewed, so go, and order the view.";
